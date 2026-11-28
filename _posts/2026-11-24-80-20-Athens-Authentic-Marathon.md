@@ -7,8 +7,8 @@ spent. It was ideal weather, not full sun but mixed with clouds, and not too war
 pleasant 15 cels.
 
 After Poznań last month I followed, prompted by an experienced runner, the last month of
-preparations once again. This time about 100%, and I was lucky enough not to fall on flu
-or something meantime. Also injuries-I was afraid of overdoing, as I was well into more
+preparations once again. This time about 100%, and I was lucky enough not to catch flu
+or something like that meantime. Also injuries-I was afraid of overdoing, as I was well into more
 than 21 weeks of training... but no, thanks Matt Fitzgerald's advice in the book,
 I could fully enjoy what I trained for.
 
