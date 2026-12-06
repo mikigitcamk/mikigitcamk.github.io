@@ -14,4 +14,4 @@ I could fully enjoy what I trained for.
 
 Next steps? Improve during the next year to just below 4h, for Ljubljana in October 2027.
 No pressure, I just want to have a motivation to continue and improve. On the way to this,
-as part of the training, is sub-20 mins 5K and sub 2hrs half-marathon. Run miki Run!
+as part of the training, is sub-20 mins 5K and sub-2hrs half-marathon. Run miki Run!
